@@ -2,5 +2,9 @@
 chromium 3 @nteodosio
 llvm-chromium 2 @nteodosio
 snap-store 4 @beruashvili
+desktop-security-center 4 @beruashvili
+firmware-updater 4 @beruashvili
+prompting-client 4 @beruashvili
+ubuntu-desktop-bootstrap 4 @beruashvili
 firefox 4 @nteodosio
 #snapd-desktop-integration 4 @rastersoft-gmail
