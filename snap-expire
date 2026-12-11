@@ -70,9 +70,10 @@ broadcast_failure(){
 }
 
 broadcast_debug(){
+    dumpFile=$(mktemp)
     s=$(sed 's/"/\\"/g')
-    s=$(printf '{"text":"```\n%s\n```"}' "$s")
-    curl -s -X POST -H 'Content-Type:application/json' -d "$s" "$1"
+    printf '{"text":"```\n%s\n```"}' "$s" > "$dumpFile"
+    curl -s -X POST -H 'Content-Type:application/json' -d "@$dumpfile" "$1"
 }
 #Expects parsed input such as
 # "llvm-chromium\t2026-03-26T00:00:00Z\tamd64\tlatest/stable/core22\t67"
