@@ -1,5 +1,5 @@
 #snap-name expire-in [mattermost-ids-to-ping]
-chromium 30 @nteodosio
+chromium 3 @nteodosio
 llvm-chromium 2 @nteodosio
 snap-store 4 @beruashvili
 firefox 4 @nteodosio
