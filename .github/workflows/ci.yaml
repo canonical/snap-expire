@@ -19,10 +19,6 @@ jobs:
           FF_CHR_LLVM: ${{ secrets.FF_CHR_LLVM }}
           SNAPD_DESKTOP_INTEGRATION: ${{ secrets.RASTER_SNAPD_DESKTOP_INTEGRATION }}
           SNAP_STORE: ${{ secrets.SNAP_STORE_SURL }}
-          SECURITY_CENTER: ${{ secrets.SECURITY_CENTER_SURL }}
-          FIRMWARE_UPDATER: ${{ secrets.FIRMWARE_UPDATER_SURL }}
-          PROMPTING_CLIENT: ${{ secrets.PROMPTING_CLIENT_SURL }}
-          UBUNTU_BOOTSTRAP: ${{ secrets.UBUNTU_BOOTSTRAP_SURL }}
           MM_URL: ${{ secrets.MM_URL }}
           API_DUMP_MM_URL: ${{ secrets.API_DUMP_MM_URL }}
           DRYRUN: ${{ github.event.inputs.dry-run }}
@@ -46,9 +42,5 @@ jobs:
              "$HOME/snap/surl/common/llvm-chromium.surl"
 
           printf %s "$SNAP_STORE" > "$HOME/snap/surl/common/snap-store.surl"
-          printf %s "$SECURITY_CENTER" > "$HOME/snap/surl/common/desktop-security-center.surl"
-          printf %s "$FIRMWARE_UPDATER" > "$HOME/snap/surl/common/firmware-updater.surl"
-          printf %s "$PROMPTING_CLIENT" > "$HOME/snap/surl/common/prompting-client.surl"
-          printf %s "$UBUNTU_BOOTSTRAP" > "$HOME/snap/surl/common/ubuntu-desktop-bootstrap.surl"
           printf %s "$SNAPD_DESKTOP_INTEGRATION" > "$HOME/snap/surl/common/snapd-desktop-integration.surl"
           ./snap-expire watched-snaps
