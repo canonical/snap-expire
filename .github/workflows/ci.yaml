@@ -17,7 +17,7 @@ jobs:
       - shell: sh
         env:
           FF_CHR_LLVM: ${{ secrets.FF_CHR_LLVM }}
-          SNAPD_DESKTOP_INTEGRATION: ${{ secrets.RASTER_SNAPD_DESKTOP_INTEGRATION }}
+          SNAPD_DESKTOP_INTEGRATION: ${{ secrets.SNAPD_DESKTOP_INTEGRATION_ALEASTO }}
           SNAP_STORE: ${{ secrets.SNAP_STORE_SURL }}
           SECURITY_CENTER: ${{ secrets.SECURITY_CENTER_SURL }}
           FIRMWARE_UPDATER: ${{ secrets.FIRMWARE_UPDATER_SURL }}
